@@ -6,64 +6,121 @@
 
 [![Versão oficial](https://img.shields.io/github/v/release/saviodebug/Macro-Yoshi?label=vers%C3%A3o&color=9250d2)](https://github.com/saviodebug/Macro-Yoshi/releases/latest)
 ![Plataforma](https://img.shields.io/badge/plataforma-Windows%20x64-9250d2)
+[![Suporte no Discord](https://img.shields.io/badge/suporte-Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/8g9PHQnTaC)
 
-### [↓ Baixar a versão oficial](https://github.com/saviodebug/Macro-Yoshi/releases/latest)
+### [↓ Baixar a versão oficial](https://github.com/saviodebug/Macro-Yoshi/releases/latest) · [Suporte no Discord](https://discord.gg/8g9PHQnTaC) · [Tutorial em vídeo](https://youtu.be/k1Yi3Al_Et0)
 
 </div>
+
+## Sumário
+
+- [Sobre](#sobre-o-yoshi)
+- [Requisitos](#requisitos)
+- [Como comprar](#como-comprar)
+- [Instalação](#instalação)
+- [Primeiro uso](#primeiro-uso)
+- [Atualizações](#atualizações)
+- [Dados de hardware](#dados-de-hardware)
+- [Problemas comuns](#problemas-comuns)
+- [Segurança](#segurança)
+- [Suporte](#suporte)
+- [Licença](#licença)
 
 ## Sobre o YOSHI
 
 O YOSHI reúne ferramentas de personalização de funções, perfis e controles de entrada. A interface mantém suas configurações organizadas para alternar entre diferentes formas de uso.
 
-## Funcionalidades
-
 A versão estável inclui:
 
-- Configuração de macros de corrida, Auto Aim, Litefoot e No Recoil.
+- Macros de corrida, Auto Aim, Litefoot e No Recoil.
 - Mira visual configurável.
 - Criação, gerenciamento, importação e exportação de perfis.
-- Configuração de atalhos de teclado e botões do mouse.
+- Atalhos de teclado e botões do mouse.
 - Editor de scripts Lua, com validação, importação e exportação.
-- Atualizações pelo aplicativo com verificação do manifesto e do arquivo baixado.
+- Atualizações pelo aplicativo, com verificação do manifesto e do arquivo baixado.
 
-## Download
+## Requisitos
 
-Baixe o arquivo `.exe` na [release oficial mais recente](https://github.com/saviodebug/Macro-Yoshi/releases/latest). Consulte as notas dessa versão antes de atualizar.
+- Windows 10 ou 11 de 64 bits (validado no Windows 11 x64).
+- Uma licença válida, comprada no canal oficial.
+- Internet para ativar a licença e receber atualizações.
+- Permissão de administrador para instalar o driver de entrada.
+- As funções de macro atuais são voltadas ao MTA e dependem da janela do jogo em primeiro plano.
+
+## Como comprar
+
+As licenças são vendidas somente no [servidor oficial do Discord](https://discord.gg/8g9PHQnTaC). Depois do pagamento, abra um ticket: a key é entregue lá, junto com o acesso ao canal de download. Licenças vendidas por terceiros não são reconhecidas e podem ser bloqueadas.
 
 ## Instalação
 
-1. Salve o executável em uma pasta no seu computador Windows.
-2. Execute o arquivo e confirme a solicitação de permissão do Windows.
-3. Informe sua licença válida quando solicitado.
+Use o **pacote completo** (`distribuir-<versão>.zip`) do canal de download do Discord ou da [release oficial](https://github.com/saviodebug/Macro-Yoshi/releases/latest).
 
-A distribuição atual é um executável direto, sem assistente de instalação. Não é necessário instalar nada. A pasta usada deve permitir a gravação dos arquivos exportados pelo aplicativo.
+1. Extraia o zip numa pasta do seu computador (não rode de dentro do zip).
+2. Abra a pasta **DRIVER - INSTALAR**, clique com o botão direito em `install_hiddriver` e escolha **Executar como administrador**.
+3. Reinicie o PC depois de instalar o driver (recomendado).
+4. **Coreconfig obrigatória:** abra a pasta `CORECONFIG` e substitua a sua `coreconfig` atual pela que vem no pacote.
+5. Abra a pasta **MACRO** e execute o **Macro do Yoshi**. Confirme a permissão do Windows.
 
-## Atualizações automáticas
+Já tem o pacote e só saiu uma versão nova? Não precisa baixar tudo de novo: o próprio aplicativo avisa e atualiza (veja [Atualizações](#atualizações)).
 
-As atualizações oficiais são distribuídas pelas Releases deste repositório. O aplicativo consulta o manifesto da versão, apresenta a atualização disponível e verifica a assinatura, o tamanho e o hash do download antes da instalação.
+## Primeiro uso
 
-Versões anteriores à migração para o GitHub podem precisar de uma atualização pelo canal anterior ou do download manual da versão atual para passar a utilizar o novo canal.
+1. Na primeira abertura, informe a **key** recebida no ticket (formato `YOSHI-…`).
+2. A key é **vinculada a este computador** na ativação. Para trocar de PC (formatação, peça nova), peça a transferência no [suporte](https://discord.gg/8g9PHQnTaC); não crie outra conta nem compartilhe a key.
+3. O prazo das licenças por dias começa a contar na ativação.
+4. Na aba **MACROS**, recomendamos ativar **Auto Aim**, **Litefoot**, **Mira na tela** e, se quiser, **Corrida**.
+5. Na aba **SCRIPTS** fica o **No Recoil**. Basta ativar.
+6. No jogo, faça o OBUG clicando no botão de atirar e mirando normalmente. O Macro faz o resto.
+
+Prefere ver? Assista ao [tutorial em vídeo](https://youtu.be/k1Yi3Al_Et0).
+
+## Atualizações
+
+As atualizações oficiais saem nas [Releases](https://github.com/saviodebug/Macro-Yoshi/releases) deste repositório e são anunciadas no canal do Macro no Discord. O aplicativo consulta o manifesto, mostra a versão disponível e, antes de instalar, confere a assinatura, o tamanho e o hash do download.
+
+Versões anteriores à migração para o GitHub podem precisar de uma atualização manual para passar a usar este canal.
+
+## Dados de hardware
+
+Para melhorar a compatibilidade e o suporte, o aplicativo envia ao YOSHI os **modelos** de CPU, GPU, quantidade de RAM e os modelos de mouse e teclado. A partir da versão 2.3.4 o envio vem **ativado por padrão**.
+
+- Não são enviados número de série, MAC, caminhos de dispositivos, nomes de arquivos nem teclas digitadas.
+- Os dados ficam vinculados à sua licença e são guardados por até 180 dias.
+- Para desativar, abra **Configurações → Hardware e periféricos → Parar e excluir meus dados**. O relatório já enviado é apagado.
+- Você também pode pedir a exclusão pelo [suporte](https://discord.gg/8g9PHQnTaC).
+
+## Problemas comuns
+
+| Problema | O que fazer |
+|---|---|
+| O Windows mostra "O Windows protegeu o computador" | O executável ainda não tem assinatura Authenticode. Clique em **Mais informações → Executar assim mesmo**, depois de conferir que baixou da release oficial. |
+| O antivírus bloqueou o arquivo | Baixe de novo só da release oficial ou do canal do Discord e adicione a pasta do Macro às exceções. Nunca use cópias de terceiros. |
+| "Key inválida" | Confira se copiou a key inteira, sem espaços. Persistindo, chame o suporte com o ID do pedido. |
+| "Key vinculada a outro computador" | Peça a transferência no suporte. |
+| Mouse ou teclado não reconhecido | Reinstale o driver como administrador e reinicie o PC. |
+| O macro não age no jogo | Confira a coreconfig do pacote e se o jogo está em primeiro plano. |
 
 ## Segurança
 
-O atualizador verifica a autenticidade do manifesto com assinatura Ed25519 e a integridade do executável com SHA-256. O executável publicado é compilado; isso não significa criptografia integral nem impede engenharia reversa.
+O atualizador verifica a autenticidade do manifesto com assinatura Ed25519 e a integridade do executável com SHA-256. O executável publicado é compilado; isso não significa criptografia integral nem impede engenharia reversa, que é proibida pela [licença](LICENSE.md).
 
-Os executáveis publicados atualmente não possuem assinatura Authenticode. A verificação automatizada deste repositório confere os arquivos publicados, sem executar o aplicativo. Novas versões estão sujeitas às verificações e aos bloqueios do processo privado de produção.
+A verificação automatizada deste repositório confere os arquivos publicados, sem executar o aplicativo. Nunca publique sua key ou dados pessoais em locais públicos. A equipe nunca pede sua senha do Discord.
 
-## Compatibilidade
+## Suporte
 
-- Aplicativo para Windows de 64 bits, validado em Windows 11 x64.
-- Licença válida e conexão para os serviços de ativação e atualização.
-- As funções de macro atuais são voltadas ao MTA e podem depender da janela em primeiro plano e das configurações de entrada.
+Todo o atendimento é feito no **Discord**: [discord.gg/8g9PHQnTaC](https://discord.gg/8g9PHQnTaC). Abra um ticket para compras, entrega de key, troca de PC, dúvidas e problemas. Informe o ID do pedido quando for sobre uma compra.
 
-## Versões
+## Licença
 
-Consulte o [histórico de releases e suas notas](https://github.com/saviodebug/Macro-Yoshi/releases).
+Software proprietário. Todos os direitos reservados. O uso exige licença válida, comprada no canal oficial, e segue a [Licença de Uso](LICENSE.md). Em resumo, é proibido:
 
-## Contato e suporte
+- revender, alugar, sublicenciar ou redistribuir o software, os executáveis ou as keys;
+- compartilhar a key ou usá-la em mais computadores do que a licença permite;
+- fazer engenharia reversa, descompilar, modificar ou criar versões derivadas;
+- burlar ativação, validação de licença ou verificações de integridade.
 
-Este repositório reúne os [downloads e comunicados de versão oficiais](https://github.com/saviodebug/Macro-Yoshi/releases). Não há outro canal de suporte divulgado aqui. Nunca publique sua chave de licença ou dados pessoais em locais públicos.
+A violação leva ao bloqueio da licença, sem reembolso.
 
 ## Avisos
 
-Utilize macros respeitando as regras dos aplicativos, jogos e serviços envolvidos. A disponibilidade de uma função não representa autorização ou aprovação de terceiros.
+Utilize macros respeitando as regras dos aplicativos, jogos e servidores envolvidos. A disponibilidade de uma função não representa autorização ou aprovação de terceiros, e o uso é de responsabilidade de quem utiliza.
