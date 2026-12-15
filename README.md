@@ -8,7 +8,7 @@
 ![Plataforma](https://img.shields.io/badge/plataforma-Windows%20x64-9250d2)
 [![Suporte no Discord](https://img.shields.io/badge/suporte-Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/8g9PHQnTaC)
 
-### [↓ Baixar a versão oficial](https://github.com/saviodebug/Macro-Yoshi/releases/latest) · [Suporte no Discord](https://discord.gg/8g9PHQnTaC) · [Tutorial em vídeo](https://youtu.be/k1Yi3Al_Et0)
+### [↓ Baixar a versão oficial](https://github.com/saviodebug/Macro-Yoshi/releases/latest) · [Suporte no Discord](https://discord.gg/8g9PHQnTaC) · [Tutorial em vídeo](https://youtu.be/k1Yi3AI_Et0)
 
 </div>
 
@@ -72,7 +72,7 @@ Já tem o pacote e só saiu uma versão nova? Não precisa baixar tudo de novo: 
 5. Na aba **SCRIPTS** fica o **No Recoil**. Basta ativar.
 6. No jogo, faça o OBUG clicando no botão de atirar e mirando normalmente. O Macro faz o resto.
 
-Prefere ver? Assista ao [tutorial em vídeo](https://youtu.be/k1Yi3Al_Et0).
+Prefere ver? Assista ao [tutorial em vídeo](https://youtu.be/k1Yi3AI_Et0).
 
 ## Atualizações
 
