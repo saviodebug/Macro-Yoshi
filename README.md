@@ -53,7 +53,7 @@ As licenças são vendidas somente no [servidor oficial do Discord](https://disc
 
 ## Instalação
 
-Use o **pacote completo** (`distribuir-<versão>.zip`) do canal de download do Discord ou da [release oficial](https://github.com/saviodebug/Macro-Yoshi/releases/latest).
+Use o **pacote completo** (`distribuir-<versão>.zip`) do canal de download do Discord. A [release oficial](https://github.com/saviodebug/Macro-Yoshi/releases/latest) traz só o executável (`macro-yoshi-<versão>.exe`) e o manifesto assinado `latest.json`, usados pelas atualizações; o driver e a coreconfig vêm apenas no pacote.
 
 1. Extraia o zip numa pasta do seu computador (não rode de dentro do zip).
 2. Abra a pasta **DRIVER - INSTALAR**, clique com o botão direito em `install_hiddriver` e escolha **Executar como administrador**.
@@ -104,7 +104,7 @@ Para melhorar a compatibilidade e o suporte, o aplicativo envia ao YOSHI os **mo
 
 O atualizador verifica a autenticidade do manifesto com assinatura Ed25519 e a integridade do executável com SHA-256. O executável publicado é compilado; isso não significa criptografia integral nem impede engenharia reversa, que é proibida pela [licença](LICENSE.md).
 
-A verificação automatizada deste repositório confere os arquivos publicados, sem executar o aplicativo. Nunca publique sua key ou dados pessoais em locais públicos. A equipe nunca pede sua senha do Discord.
+A verificação automatizada deste repositório (`.github/verify_release.py`, toda semana e a cada release) baixa a release mais recente e confere a assinatura do manifesto, o tamanho, o SHA-256 e a lista de arquivos publicados, sem executar o aplicativo. A chave que aparece nesse script é a chave **pública** de verificação; a chave privada de assinatura não está neste repositório. Nunca publique sua key ou dados pessoais em locais públicos. A equipe nunca pede sua senha do Discord.
 
 ## Suporte
 
