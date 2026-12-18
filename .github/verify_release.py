@@ -10,7 +10,7 @@ import urllib.request
 
 REPO = 'saviodebug/Macro-Yoshi'
 REPOSITORIES = (REPO, 'saviodebug/yoshi-updates')
-KEY = 'DwIcWrpViPskNtooK3lflZYEN7pCVAsDnhwIBVBGh8Y='
+KEY = 'DwIcWrpViPskNtooK3lflZYEN7pCVAsDnhwIBVBGh8Y='  # chave pública Ed25519 do manifesto, não é segredo. gitleaks:allow
 
 def validate_transport_url(target, *, initial=False):
     from urllib.parse import urlsplit
